@@ -11,3 +11,6 @@
       - accessToken
       - expires_at
       - refreshToken
+    - tasks
+      - <taskId>
+        - status: <"completed" | "failed">
