@@ -1,0 +1,13 @@
+- users
+  - <userId>
+    - dateLastUpdated: <UNIX timestamp>
+    - favorites
+      - <favoriteId>: <Highlight[]>
+    - highlights
+      - [0... numBooks]
+        - title: <string>
+        - quotes: <Highlight[]>
+    - tokens
+      - accessToken
+      - expires_at
+      - refreshToken
