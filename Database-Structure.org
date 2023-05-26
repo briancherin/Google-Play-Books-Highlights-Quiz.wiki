@@ -3,8 +3,8 @@
     - dateLastUpdated: <UNIX timestamp>
     - favorites
       - <favoriteId>: <Highlight[]>
-    - highlights
-      - [0... numBooks]
+    - highlights:
+      - <Book title>:
         - title: <string>
         - quotes: <Highlight[]>
     - tokens
