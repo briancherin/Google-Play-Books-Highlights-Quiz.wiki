@@ -14,3 +14,4 @@
     - tasks
       - <taskId>
         - status: <"completed" | "failed">
+        - description: <string>
