@@ -13,5 +13,5 @@
       - refreshToken
     - tasks
       - <taskId>
-        - status: <"completed" | "failed">
+        - status: <"completed" | "failed" | "progress">
         - description: <string>
